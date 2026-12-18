@@ -5,7 +5,7 @@ description: Diagnose and plan Shopping, Performance Max and Merchant Center for
 # Shopping and Performance Max
 
 ## How to work (saves the user's Magnify allowance)
-You are the analyst: read with Magnify's catalogue and Ads tools and decide with this skill. Prefer whole-catalogue reads before examples: `get_catalog_summary` for counts, then `search_catalog_products` with filters, `get_product_opportunities`, `get_zombie_products`, `get_label_status`, `get_feed_health`, `get_pmax_diagnostics`. Read each once per period. If a read is refused for the user's plan, or the evidence is not covered by any tool, use `ask_magnifai` for that part only. Feed changes, titles, labels, campaigns and tests are writes: prepare them (section 5).
+You are the analyst: read with Magnify's catalogue and Ads tools and decide with this skill. Prefer whole-catalogue reads before examples: `get_catalog_summary` for counts, then `search_catalog_products` with filters, `get_product_opportunities`, `get_zombie_products`, `get_label_status`, `get_feed_health`, `get_pmax_diagnostics`. Read each once per period. If a read is refused for the user's plan, say so and name the plan that includes it; use `ask_magnifai` only when the user asks for MagnifAI by name. Feed changes, titles, labels, campaigns and tests are writes: prepare them (section 5).
 
 ## 1. Feed first (the largest lever in Shopping and PMax)
 - Zero disapprovals and no relevant warnings (GTIN, price, availability, images). Many disapprovals in a row can end in a suspension: fix, do not "test" Google.
@@ -33,7 +33,7 @@ Pick the structure from budget and conversion volume: `references/architecture.m
 Weekly and monthly checklists, decision trees and the PMax specifics (assets, channels, audience signals, search terms, brand exclusion): `references/shopping.md` and `references/pmax.md`.
 
 ## 5. Changes
-Titles, labels, feed publication, campaigns and tests are writes. For titles use `generate_title_drafts` and `prepare_title_changes`; for a fully specified Standard Shopping campaign, `prepare_standard_shopping_campaign` (no AI cost); for multi-resource builds, `ask_magnifai` in mode `prepare`. Show the exact preview and the approval link. The owner approves in Magnify (a yes in chat is not approval). Then confirm with `get_action_status`.
+Titles, labels, feed publication, campaigns and tests are writes. For titles use `generate_title_drafts` and `prepare_title_changes`; for a fully specified Standard Shopping campaign, `prepare_standard_shopping_campaign` (no AI cost); for multi-resource builds (PMax asset groups and texts, listing groups), design them yourself and send one `request_google_ads_change_for_owner_review` proposal. Show the exact preview and the approval link. The owner approves in Magnify (a yes in chat is not approval). Then confirm with `get_action_status`.
 
 ## 6. Present it
 Lead with the few products, segments or feed issues that matter most, with spend, revenue or ROAS and the period. Separate Shopping from PMax limits and observed facts from estimates. Never invent uplift, conversions or test winners; call an experiment causal only when its report says so.
