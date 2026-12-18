@@ -38,12 +38,12 @@ Read only what the decision needs: `get_performance` (2 units on Operator) for t
 ## 2. Prepare the change
 - **One exact change** ("pause campaign X", "set the target CPA to 40"): use the typed `prepare_owner_requested_*` or `prepare_*` tool when one exists, or `list_google_ads_capabilities`, `describe_google_ads_capability` and `prepare_google_ads_change`, with IDs from Magnify reads. No AI cost.
 - **Replace a Search ad**: `list_search_ad_resources`, `get_search_ad_creative_evidence`, then `prepare_search_ad_replacement` with the complete copy; pass its `action_parameters` unchanged to `prepare_google_ads_change`. Magnify computes the source fingerprint: never invent one.
-- **A multi-resource build** (negative lists, a new campaign from research, reviewed ad copy for the account): `ask_magnifai` in mode `prepare` with the full objective and the analysis you already did.
+- **A multi-resource build**: design it yourself, then prepare it with the builder that fits: `prepare_negative_keyword_lists` for negative lists, `prepare_search_campaign` for a new Search campaign (Magnify reviews its ad copy), `prepare_standard_shopping_campaign` for Standard Shopping, and one `request_google_ads_change_for_owner_review` proposal for anything else (PMax asset groups and texts, sitelinks, bidding, targeting). No Magnify AI cost. Use `ask_magnifai` only when the user asks for MagnifAI by name.
 
 ## 3. Approval
 Show the exact preview: what changes, where, the expected effect, risks and how to undo it. Give the approval link. Approval happens only on the signed-in Magnify page. A "yes" in chat is never approval: never call an execute tool because the user agreed in chat.
 
 ## 4. Execute and verify
-After the owner approved in Magnify, call exactly the `execute_tool` named by the preview or by `get_action_status`, then `get_action_status` to confirm the Google Ads read-back. For an `ask_magnifai` proposal, resume `ask_magnifai` with the same request_id. Report only the confirmed result.
+After the owner approved in Magnify, call exactly the `execute_tool` named by the preview or by `get_action_status`, then `get_action_status` to confirm the Google Ads read-back. For a proposal the user asked MagnifAI for, resume `ask_magnifai` with the same request_id. Report only the confirmed result.
 
 If Magnify reports a blocker (no paid access, missing consent, unsafe signal health, protected learning), explain it and use `get_operator_access` for the access link. Avoid bulk or irreversible changes unless the user approved their exact scope. If the user rejects a proposal, call `cancel_prepared_action`.

@@ -10,7 +10,7 @@ Read the data yourself and build the structure with the method below; do not han
 - The account's own winners: `get_search_terms` (4 units) once for a stated period. Search, Shopping and PMax terms with 2+ conversions at or above target are the best seeds.
 - If budget, target CPA, country or language are missing, ask once. Without a target CPA, give the CPA the budget implies.
 - If no Google Ads account is connected, say so: there are no real volumes, and any list is ideas only, labelled as such.
-- Use `ask_magnifai` in mode `prepare` only to create the campaigns or keywords the owner wants, passing your structure.
+- To create what the owner wants, prepare your structure yourself: `prepare_search_campaign` for a new campaign, `prepare_owner_requested_keywords_addition` for keywords in an existing ad group.
 
 ## 2. Method
 1. **Seeds**: products, services and categories, converting search terms, landing pages.
