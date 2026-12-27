@@ -29,6 +29,9 @@ The skills share one media-buyer playbook with the Magnify server (`plugins/magn
 
 Availability depends on user, store permissions, tool support and live evidence. We **do not** promise unrestricted Google Ads writes or an inline Claude approval widget.
 
+## Other AI models that write results
+Claude does the analysis in most requests, but MagnifAI answers, product title drafts and roasts are written by another AI model, not Claude. For these, Magnify sends your request and the account or product data it needs to Google (Gemini) or OpenRouter, with OpenAI or Anthropic as backup for titles and roasts. See [which tools and who runs each model](plugins/magnify-google-ads/README.md#other-ai-models-that-write-results).
+
 ## Verification
 Run `node scripts/validate.mjs` to check the package offline. Where Claude Code CLI is available, run `claude plugin validate .` and `claude plugin validate ./plugins/magnify-google-ads`. Neither proves OAuth or live MCP readiness.
 
