@@ -1,6 +1,6 @@
 ---
 name: shopping-pmax
-description: Diagnose and plan Shopping, Performance Max and Merchant Center for ecommerce - feed health and compliance, product titles, hero/sidekick/villain/zombie segmentation, campaign architecture by budget, PMax assets, channels and audience signals - using Magnify evidence with the fewest reads.
+description: Diagnose and plan Shopping, Performance Max and Merchant Center for ecommerce - feed health and compliance, product titles, hero/sidekick/villain/zombie segmentation, campaign architecture by budget, PMax assets, channels and audience signals - using Magnify evidence with the fewest reads. Title drafts are written by another AI model that Magnify calls, run by Google (Gemini) or OpenRouter, with OpenAI or Anthropic as backup.
 ---
 # Shopping and Performance Max
 

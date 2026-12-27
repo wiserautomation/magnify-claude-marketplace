@@ -1,7 +1,7 @@
 {
   "name": "magnify-google-ads",
-  "version": "1.8.0",
-  "description": "Roast your Google Ads: find wasted spend and fix it in chat. Evidence-based Google Ads, Shopping, Performance Max and Merchant Center diagnostics with approval-gated optimization through Magnify.",
+  "version": "1.8.1",
+  "description": "Roast your Google Ads: find wasted spend and fix it in chat. Evidence-based Google Ads, Shopping, Performance Max and Merchant Center diagnostics with approval-gated optimization through Magnify. MagnifAI answers, product title drafts and roasts are written by another AI model, not Claude: Magnify sends the request to Google (Gemini) or OpenRouter, with OpenAI or Anthropic as backup.",
   "author": {
     "name": "Magnify",
     "url": "https://magnifyshopping.com"

@@ -31,6 +31,8 @@ Roast and grade your account, find search terms, products and campaigns that spe
 
 Magnify can also prepare supported Google Ads changes, such as pausing a campaign, updating a budget or adding negative keywords. Every change starts as an exact preview. The workspace owner approves it on the signed-in Magnify page, then Magnify applies it and reads the result back from Google Ads. Nothing changes because of a message in chat.
 
+Some results are written by another AI model, not Claude: MagnifAI answers, product title drafts and roasts. For these, Magnify sends your request and the account or product data it needs to Google (Gemini) or OpenRouter, with OpenAI or Anthropic as backup for titles and roasts.
+
 Amounts are observed spend to review, not guaranteed savings. Magnify does not promise ROAS improvements.
 
 **Use cases:** find wasted spend; audit a Google Ads account; diagnose a drop in performance; audit Performance Max, Shopping and Merchant Center feeds; prepare supervised Google Ads changes.
@@ -51,7 +53,7 @@ Amounts are observed spend to review, not guaranteed savings. Magnify does not p
 | Plugin path | `plugins/magnify-google-ads` |
 | Branch | `main` |
 | Reads or stores personal data | Through the Magnify connector only: account and advertising data the user authorizes |
-| Sends data to services other than declared connectors | No |
+| Sends data to services other than declared connectors | The plugin sends data only to the Magnify connector. For MagnifAI answers, product title drafts and roasts, Magnify's server passes the request to Google (Gemini) or OpenRouter, with OpenAI or Anthropic as backup for titles and roasts. |
 | Retention | Per the privacy policy |
 | Intended for people under 18 | No |
 | New versions | GitHub push webhook |

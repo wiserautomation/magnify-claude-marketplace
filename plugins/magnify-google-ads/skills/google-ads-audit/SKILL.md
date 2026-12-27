@@ -1,6 +1,6 @@
 ---
 name: google-ads-audit
-description: Roast, grade, audit or diagnose a connected Google Ads account in the right order (tracking and feed, then structure, bidding and products) with the fewest Magnify reads; find wasted spend, broken tracking, feed problems and the highest-impact fixes. Use for audits, roasts, "why did sales drop", "ROAS is low", "not spending", weekly or monthly reviews.
+description: Roast, grade, audit or diagnose a connected Google Ads account in the right order (tracking and feed, then structure, bidding and products) with the fewest Magnify reads; find wasted spend, broken tracking, feed problems and the highest-impact fixes. Use for audits, roasts, "why did sales drop", "ROAS is low", "not spending", weekly or monthly reviews. Roast text comes from another AI model that Magnify calls, run by Google (Gemini) or OpenRouter, with OpenAI or Anthropic as backup.
 ---
 # Audit Google Ads with Magnify
 
